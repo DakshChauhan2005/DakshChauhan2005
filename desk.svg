@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Daksh Chauhan — Software Engineer</title>
+  <desc id="desc">A glowing terminal, a mug of coffee and a plant on a desk overlooking the city at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1530"/><stop offset=".36" stop-color="#243e68"/><stop offset=".6" stop-color="#716090"/><stop offset=".8" stop-color="#fa9379"/><stop offset="1" stop-color="#ffcb91"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#091323"/><stop offset=".35" stop-color="#0b1629" stop-opacity=".98"/><stop offset=".54" stop-color="#0c172d" stop-opacity=".84"/><stop offset=".79" stop-color="#0c172d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="case" x2="0.22" y2="1">
+      <stop stop-color="#ffe4b8"/><stop offset=".58" stop-color="#eab18b"/><stop offset="1" stop-color="#c07c73"/>
+    </linearGradient>
+    <linearGradient id="wood" x2=".1" y2="1">
+      <stop stop-color="#b16462"/><stop offset="1" stop-color="#452944"/>
+    </linearGradient>
+    <radialGradient id="glass">
+      <stop stop-color="#17545b"/><stop offset="1" stop-color="#0c242f"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffdc94" stop-opacity=".45"/><stop offset="1" stop-color="#fec187" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#92fdea" stroke-opacity=".10" d="M0 1h4"/></pattern>
+    <pattern id="lights" width="28" height="32" patternUnits="userSpaceOnUse"><path fill="#ffbd8c" d="M2 4h4v6H2zM19 14h4v6h-4zM11 24h4v6h-4z"/><path fill="#b287a2" d="M19 4h4v6h-4zM2 24h4v6H2z"/></pattern>
+    <pattern id="keys" width="14" height="7" patternUnits="userSpaceOnUse"><rect x="1" width="12" height="5" fill="#f4bf99" rx="1"/></pattern>
+    <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#fff3ce"/>
+    <path id="city" d="M550 270v-48h55v-28h46v14h25v-36h10v-8h15v8h8v61h16v-29h32v-14h36v20h117v-20h30v28h32v-46h27v61h15v-33h40v-14h36v19h22v-42h33v-13h12v-19h6v19h14v13h23v107Z"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor { animation: pulse 1.8s ease-in-out infinite }
+        .steam { animation: drift 4s ease-in-out infinite }
+        .stars { animation: pulse 4.7s ease-in-out infinite }
+      }
+      @keyframes pulse { 50% { opacity: .25 } }
+      @keyframes drift { 50% { transform: translateY(-6px); opacity: .3 } }
+    </style>
+  </defs>
+
+  <!-- Evening skyline -->
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <circle cx="1048" cy="78" r="104" fill="url(#halo)"/>
+  <circle cx="1048" cy="78" r="34" fill="#ffe6b3"/>
+  <g fill="#ffe4c5">
+    <path d="M576 113h2v2h-2zM658 51h3v3h-3zM716 85h2v2h-2zM753 28h2v2h-2zM795 57h3v3h-3zM849 34h2v2h-2zM956 73h2v2h-2zM1002 22h3v3h-3zM1123 63h2v2h-2zM1168 36h3v3h-3zM1136 102h3v3h-3zM995 101h2v2h-2zM1087 127h2v2h-2z"/>
+  </g>
+  <g class="stars">
+    <use href="#star" x="712" y="51"/><use href="#star" x="931" y="38"/><use href="#star" x="1108" y="40"/><use href="#star" x="1162" y="89"/><use href="#star" x="648" y="118"/>
+  </g>
+  <path d="M945 124h91l-23-5h-15l-21 2ZM1052 98h90l-17-3h-42ZM585 151h159l-22-4h-23l-18-4h-39Z" fill="#ffb8af" opacity=".52"/>
+  <path d="M564 270v-66h50v-50h23v23h39v24h32v-50h49v55h200v-44h29v22h15v-29h19v23h51v-39h13v-6h6v6h12v38h23v-25h31v39h44v79Z" fill="#705274"/>
+  <g fill="#543c62">
+    <path d="M1012 210v-33h5v-22h4v22h5c-6-18 13-21 19-35 6 14 25 17 19 35h5v-22h4v22h5v33Z"/>
+    <path d="M1045 146v-12m-26 26v-10m52 10v-10" stroke="#543c62" stroke-width="2"/>
+  </g>
+  <use href="#city" fill="#302b50"/><use href="#city" fill="url(#lights)" opacity=".6"/>
+  <path fill="#171a34" d="M520 240h85v-38h36v22h92v28h220v-26h27v-13h49v21h40v-10h37v-37h35v35h59v66H520Z"/>
+  <path stroke="#fbae83" stroke-width="5" d="M994 224h5m4 0h5m111-21h5m3 0h5m-17 10h5m-49 22h4m-90 2h5m-374-20h6"/>
+  <path fill="#161b32" d="M743 0h13v268h-13zm394 0h13v268h-13z"/>
+  <path fill="#0a1023" d="M486 254h714v20H486z"/>
+  <path fill="url(#wood)" d="M470 268h730v52H470z"/>
+  <path stroke="#ffb784" stroke-width="2" d="M600 268h600"/>
+  <path stroke="#ee9d88" opacity=".5" d="M660 287h170m107-7h218m-99 21h144m-394 8h-94m415-18h42"/>
+  <rect width="1200" height="320" fill="url(#shade)"/>
+  <!-- Desk and monitor -->
+  <g fill="#170f24" opacity=".74">
+    <ellipse cx="882" cy="276" rx="153" ry="12"/>
+    <ellipse cx="1076" cy="282" rx="59" ry="8"/>
+    <ellipse cx="717" cy="279" rx="55" ry="8"/>
+  </g>
+  <g stroke="#101529" stroke-width="5" stroke-linejoin="round">
+    <path d="M925 234q23 42 79 39t65 9" fill="none"/>
+    <path fill="#815364" d="M796 249h166v26H796z"/>
+    <path fill="#c98572" d="M794 260h144v15H794z"/>
+    <rect x="775" y="79" width="211" height="184" rx="16" fill="#855669"/>
+    <rect x="765" y="79" width="196" height="184" rx="15" fill="url(#case)"/>
+    <rect x="779" y="93" width="168" height="124" rx="14" fill="#804e56" stroke-width="3"/>
+    <rect x="785" y="100" width="156" height="112" rx="15" fill="url(#glass)" stroke-width="4"/>
+  </g>
+  <rect x="787" y="102" width="152" height="108" rx="14" fill="url(#scan)"/>
+  <path fill="none" d="M796 135v-12q0-12 13-12h25" stroke="#8affdd" stroke-width="4" opacity=".28" stroke-linecap="round"/>
+  <path fill="none" stroke="#8afad5" stroke-width="8" d="m832 138 21 18-21 18"/>
+  <path class="cursor" d="M863 174h33" stroke="#8afad5" stroke-width="7"/>
+  <path stroke="#362339" stroke-width="6" d="M881 237h62"/>
+  <path stroke="#ffdc9f" stroke-width="2" d="M881 242h62M782 85h158"/>
+  <rect x="783" y="232" width="16" height="10" rx="3" fill="#302438"/>
+  <circle cx="791" cy="237" r="3" fill="#8afad5"/>
+  <path stroke="#432c43" stroke-width="4" d="M969 121h9m-9 8h9m-9 8h9m-9 8h9m-9 8h9m-9 8h9"/>
+  <path fill="#a16569" stroke="#101529" stroke-width="4" stroke-linejoin="round" d="M781 276h181l16 22v9H761v-9Z"/>
+  <path fill="#ffcf9d" d="M782 278h178l14 19H766Z"/>
+  <path fill="#593d52" d="M790 280h162l10 14H779Z"/>
+  <path fill="url(#keys)" d="M790 280h162l10 14H779Z"/>
+  <path d="M841 292h57" stroke="#ffe1a8" stroke-width="4"/>
+  <!-- Coffee -->
+  <g stroke="#14172e" stroke-width="4" stroke-linejoin="round">
+    <path d="M1090 240h17q15 0 10 14t-27 12" fill="none" stroke-width="12"/>
+    <path d="M1090 240h17q15 0 10 14t-27 12" fill="none" stroke="#f89c6e"/>
+    <path d="M1037 232h60l-4 40q-1 10-13 10h-26q-11 0-12-10Z" fill="#f89c6e"/>
+    <ellipse cx="1067" cy="232" rx="30" ry="5" fill="#4a2439" stroke="#ffdda8"/>
+    <path d="M1045 240l3 27" stroke="#ffce90"/>
+    <path d="m1060 251 7 6 7-6v7l-7 7-7-7Z" stroke="none" fill="#9e4150"/>
+  </g>
+  <path class="steam" d="M1058 218c-16-17 16-20 2-37m14 36c-12-11 9-18 3-25" stroke="#ffe9c9" stroke-width="4" stroke-linecap="round" fill="none" opacity=".72"/>
+  <!-- Plant -->
+  <g stroke="#11172b" stroke-width="4" stroke-linejoin="round">
+    <path fill="#338682" d="M705 241q-5-43-49-49 7 33 49 49m4-12q-5-46 39-64-1 44-39 64"/>
+    <path fill="#66c6a2" d="M706 216q-32-28-13-66 28 31 13 66m6 22q8-36 43-30-12 26-43 30"/>
+    <path d="M704 251q5-43-7-78m9 55 26-39m-28 46-30-29" fill="none" stroke-width="3"/>
+    <path d="M676 239h62l-8 39h-46Z" fill="#b35953"/>
+    <path d="M671 232h72v12h-72Z" fill="#ffab76"/>
+    <path d="m730 246-5 26" stroke="#fa916a"/>
+  </g>
+
+  <!-- Identity -->
+  <text x="65" y="157" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#fff6e8">Daksh Chauhan</text>
+  <text x="70" y="213" font-family="Consolas, Menlo, monospace" font-size="34" fill="#88f5d3">Software Engineer</text>
+</svg>
