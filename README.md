@@ -1,29 +1,45 @@
-<img src="./desk.svg" width="100%" alt="Daksh Chauhan — Software Engineer" />
+<a href="https://dakshchauhan2005.github.io/Portfolio/"><img src="./desk.svg" width="100%" alt="Daksh Chauhan — Software Engineer in Lucknow, India. Open my desktop portfolio." /></a>
 
-I'm Daksh, a backend developer intern in Lucknow, India. I build **Node.js** APIs and **React** apps. My latest projects let you watch an AI response arrive token by token and trace an answer back to a line of code.
+<p align="center">
+  <a href="https://dakshchauhan2005.github.io/Portfolio/"><img width="23%" src="./portfolio-link.svg" alt="Portfolio" /></a>
+  <a href="https://dakshchauhan2005.github.io/Portfolio/resume.pdf"><img width="23%" src="./resume-link.svg" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/dakshchauhan-/"><img width="23%" src="./linkedin-link.svg" alt="LinkedIn" /></a>
+  <a href="mailto:dakahchauhan111@gmail.com"><img width="23%" src="./email-link.svg" alt="Email" /></a>
+</p>
 
-**[Portfolio](https://dakshchauhan2005.github.io/Portfolio/)** · [Résumé](https://dakshchauhan2005.github.io/Portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dakshchauhan-/) · [Email](mailto:dakahchauhan111@gmail.com)
+I'm Daksh, a **backend developer intern** and B.Tech student at Babu Banarasi Das University. I build chat apps and code search tools with **Node.js** and **React**. Try `open projects` in my [portfolio terminal](https://dakshchauhan2005.github.io/Portfolio/).
 
 ## Selected work
 
-### [SnapSeek](https://github.com/DakshChauhan2005/SnapSeek) · Real-time AI chat
+<a href="https://github.com/DakshChauhan2005/SnapSeek"><img src="./snapseek.svg" width="100%" alt="01 · SnapSeek — Real-time chat with Node.js, Socket.IO and MongoDB" /></a>
 
-**What if the model fails after the server has already replied?** I save the message in MongoDB and return `202 Accepted`. From there, Socket.IO delivers both tokens and errors to the same chat room, so the person waiting for a reply can tell when something went wrong.
+**How do you catch the first token?** In SnapSeek, I send the socket ID with each message. The server adds that socket to the chat room before asking the model to reply, so the stream can start without waiting for a second request.
 
-[Follow a message through the controller](https://github.com/DakshChauhan2005/SnapSeek/blob/f25633a95a60a3e7d8caddee97d63856eb7a7a64/BACKEND/controller/chat.controller.js#L33-L74) · [Architecture](https://github.com/DakshChauhan2005/SnapSeek/blob/main/docs/ARCHITECTURE.md)
+[Request](https://github.com/DakshChauhan2005/SnapSeek/blob/f25633a95a60a3e7d8caddee97d63856eb7a7a64/FRONTEND/src/features/chat/services/chat.api.js#L14-L18) · [Stream](https://github.com/DakshChauhan2005/SnapSeek/blob/f25633a95a60a3e7d8caddee97d63856eb7a7a64/BACKEND/controller/chat.controller.js#L32-L73) · [React handler](https://github.com/DakshChauhan2005/SnapSeek/blob/f25633a95a60a3e7d8caddee97d63856eb7a7a64/FRONTEND/src/features/chat/hooks/useChat.js#L25-L41)
 
-### [Codebase Q&A](https://github.com/DakshChauhan2005/RAG-Based-Chatbot) · Repository search
+<a href="https://github.com/DakshChauhan2005/RAG-Based-Chatbot"><img src="./code-search.svg" width="100%" alt="02 · Codebase Q&amp;A — Code search with Express, Mistral and vector search" /></a>
 
-I built an Express API that answers questions about GitHub repos. It indexes code in the background and uses vector search to find relevant snippets. The model picks the snippets it used, and the API looks up their exact file paths and line numbers to build citations.
+**Where did that answer come from?** Ask a question about a GitHub repo and the API returns an answer with code snippets. The API builds citations from the file paths and line numbers I save when indexing each snippet.
 
-[Track an indexing job](https://github.com/DakshChauhan2005/RAG-Based-Chatbot/blob/5bd813666fe033b5c7663dd3631b8c361f92b7f2/src/routes/ingest.route.js#L17-L49) · [See how citations are built](https://github.com/DakshChauhan2005/RAG-Based-Chatbot/blob/5bd813666fe033b5c7663dd3631b8c361f92b7f2/src/services/ask.pipeline.js#L17-L46)
+[Indexing pipeline](https://github.com/DakshChauhan2005/RAG-Based-Chatbot/blob/5bd813666fe033b5c7663dd3631b8c361f92b7f2/src/services/ingest.pipeline.js#L68-L83) · [Retrieval and citations](https://github.com/DakshChauhan2005/RAG-Based-Chatbot/blob/5bd813666fe033b5c7663dd3631b8c361f92b7f2/src/services/ask.pipeline.js#L17-L46)
 
-### [Desktop portfolio](https://dakshchauhan2005.github.io/Portfolio/) · React window manager
+<a href="https://dakshchauhan2005.github.io/Portfolio/"><img src="./desktop.svg" width="100%" alt="03 · Desktop portfolio — Window management with React, Canvas and Web Audio" /></a>
 
-Open **Terminal**, type `open projects`, then close and reopen Terminal. Your command history is still there. I mount each window on first use and hide it on close, so it keeps its state without loading every app up front.
+**Close Terminal and open it again.** Your command history is still there. I keep each React window mounted after its first use. That preserves its state while letting heavier apps like the PDF viewer load only when you open them.
 
-[Window manager](https://github.com/DakshChauhan2005/Portfolio/blob/fa49e9879ac639465168b4ccfa515585657c2f67/src/hooks/useWindowManager.js#L96-L115) · [Terminal commands](https://github.com/DakshChauhan2005/Portfolio/blob/fa49e9879ac639465168b4ccfa515585657c2f67/src/components/windows/Cli.jsx#L88-L106)
+[Open desktop](https://dakshchauhan2005.github.io/Portfolio/) · [Windows](https://github.com/DakshChauhan2005/Portfolio/blob/fa49e9879ac639465168b4ccfa515585657c2f67/src/App.jsx#L268-L288) · [Animation](https://github.com/DakshChauhan2005/Portfolio/blob/fa49e9879ac639465168b4ccfa515585657c2f67/src/hooks/useWindowAnimation.js#L26-L48)
+
+<details>
+<summary><b>How this profile works</b></summary>
+
+The train, the blinking cat and the reflections on the Gomti are all SVG. A [Node.js script](./artwork.cjs) draws the scenes from rectangles and paths. It uses a fixed random seed so the city lights stay in the same windows on every build.
+
+Run `node artwork.cjs` to redraw the scenes. The animations use CSS and stay still when you prefer reduced motion.
+
+</details>
 
 ---
 
-I'm pursuing a B.Tech at Babu Banarasi Das University (2023–2027) and looking for **backend or full-stack internships**. [Get in touch](mailto:dakahchauhan111@gmail.com).
+**Open to backend and full-stack internships.** [Email me](mailto:dakahchauhan111@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/dakshchauhan-/).
+
+<img src="./river.svg" width="100%" alt="The Lucknow skyline and Rumi Darwaza reflected in the Gomti at sunset." />
